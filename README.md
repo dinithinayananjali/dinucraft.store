@@ -1,0 +1,2 @@
+# dinucraft.store
+DinuCraft Website
